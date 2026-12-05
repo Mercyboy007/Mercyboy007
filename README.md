@@ -32,6 +32,6 @@ I build automations that take repetitive business work (answering leads, researc
 
 ## Let's talk
 
-📧 **anuafolabichoosen@gmail.com**
+📧 **anu.a.afolabi@gmail.com**
 
 *If you spend hours a week on a task that follows the same steps every time, it can probably be automated. Tell me what it is.*
